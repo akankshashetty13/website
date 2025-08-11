@@ -1,0 +1,30 @@
+h1{
+    color:red;
+    background-color:rgb(233,222,222);
+    text-align:center;
+    text-decoration: overline;
+    text-transform:uppercase;
+    letter-spacing: 5px;
+    text-shadow:yellow 2px 3px 5px;
+}
+body{
+    background-color: purple;
+    background-image: url("image.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+p{
+    text-indent:50px;
+    text-transform: capitalize;
+    word-spacing: 3px;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: plum;
+    font-size: 20px;
+    margin-top: 150px;
+    margin-bottom: 150px;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 50px;
+}
+
+
